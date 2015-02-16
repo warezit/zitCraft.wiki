@@ -1,1 +1,1 @@
-![zitCraft.logo](http://i.imgur.com/ZQwgUWe.png)
+![zitCraft.logo](http://i.imgur.com/DbnsvUx.png)
