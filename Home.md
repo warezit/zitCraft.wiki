@@ -8,6 +8,4 @@ The zitCraft **Official Website** is [located here](http://steamtrade.me/project
 
 The zitCraft **Issue Tracker** is [located here](https://github.com/warezit/zitCraft)
 
-The zitCraft **Official Mod List** is [located here](http://i.imgur.com/UtxhUbb.png)
-
 ***
