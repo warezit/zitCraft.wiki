@@ -179,95 +179,95 @@
 
 [OpenModsLib](http://www.curse.com/mc-mods/minecraft/228815-openmodslib)
 
-[GitHub]()
+[OpenPeripheral-Integration](http://www.curse.com/mc-mods/minecraft/228819-openperipheral-integration)
 
-[GitHub]()
+[Opis](http://www.curse.com/mc-mods/minecraft/opis)
 
-[GitHub]()
+[OreDictionaryConverter](http://www.curse.com/mc-mods/minecraft/227564-oredictionaryconverter)
 
-[GitHub]()
+[Origin](http://www.curse.com/mc-mods/minecraft/origin)
 
-[GitHub]()
+[Pam's HarvestCraft](http://www.curse.com/mc-mods/minecraft/221857-pams-harvestcraft)
 
-[GitHub]()
+[Player API](http://minecraft.curseforge.com/mc-mods/228969-player-api)
 
-[GitHub]()
+[Practicalties](http://practicalities.jotato.com/)
 
-[GitHub]()
+[Project Red - Base](http://www.curse.com/mc-mods/minecraft/228702-project-red-base)
 
-[GitHub]()
+[Project Red - Compat](http://www.curse.com/mc-mods/minecraft/229050-project-red-compat)
 
-[GitHub]()
+[Project Red - Integration](http://www.curse.com/mc-mods/minecraft/229045-project-red-integration)
 
-[GitHub]()
+[Project Red - Lighting](http://www.curse.com/mc-mods/minecraft/229046-project-red-lighting)
 
-[GitHub]()
+[Project Red - Mechanical](http://www.curse.com/mc-mods/minecraft/229048-project-red-mechanical)
 
-[GitHub]()
+[Project Red - World](http://www.curse.com/mc-mods/minecraft/229049-project-red-world)
 
-[GitHub]()
+[QuarryPlus](http://sourceforge.net/projects/yogpstopmcmods/files/Release/jar/QuarryPlus/)
 
-[GitHub]()
+[Railcraft](http://www.curse.com/mc-mods/minecraft/railcraft)
 
-[GitHub]()
+[Random Things](http://www.curse.com/mc-mods/minecraft/random-things)
 
-[GitHub]()
+[Redstone Arsenal](http://www.curse.com/mc-mods/minecraft/redstone-arsenal)
 
-[GitHub]()
+[Reliquary](http://www.curse.com/mc-mods/minecraft/reliquary)
 
-[GitHub]()
+[Remote IO](http://www.curse.com/mc-mods/minecraft/remote-io)
 
-[GitHub]()
+[RFTools](http://www.curse.com/mc-mods/minecraft/224641-rftools)
 
-[GitHub]()
+[Roguelike Dungeons](http://www.curse.com/mc-mods/minecraft/221585-roguelike-dungeons)
 
-[GitHub]()
+[Schematica](http://www.curse.com/mc-mods/minecraft/225603-schematica)
 
-[GitHub]()
+[SecretRoomsMod](http://www.curse.com/mc-mods/minecraft/secretroomsmod)
 
-[GitHub]()
+[Simply Jetpacks](http://www.curse.com/mc-mods/minecraft/simply-jetpacks)
 
-[GitHub]()
+[Solar Flux](http://www.curse.com/mc-mods/minecraft/223548-solar-flux)
 
-[GitHub]()
+[The Spice of Life](http://www.curse.com/mc-mods/minecraft/220811-the-spice-of-life)
 
-[GitHub]()
+[SOUL SHARDS: REBORN](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1445947-1-7-10-soul-shards-reborn-original-soul-shards)
 
-[GitHub]()
+[Statues](http://www.curse.com/mc-mods/minecraft/227575-mob-statues)
 
-[GitHub]()
+[Steve's Carts 2](http://www.curse.com/mc-mods/minecraft/228625-steves-carts-2)
 
-[GitHub]()
+[Steve's Factory Manager](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293066-1-7-2-steves-factory-manager)
 
-[GitHub]()
+[Tails](http://www.curse.com/mc-mods/minecraft/223584-tails)
 
-[GitHub]()
+[Thaumcraft Node Tracker](http://www.curse.com/mc-mods/minecraft/227328-thaumcraft-node-tracker)
 
-[GitHub]()
+[Tinkers Construct](http://www.curse.com/mc-mods/minecraft/tinkers-construct)
 
-[GitHub]()
+[Thaumcraft](http://www.curse.com/mc-mods/minecraft/223628-thaumcraft)
 
-[GitHub]()
+[Thaumcraft NEI Plugin](http://www.curse.com/mc-mods/minecraft/225095-thaumcraft-nei-plugin)
 
-[GitHub]()
+[Thaumic Energistics](http://www.curse.com/mc-mods/minecraft/223666-thaumic-energistics)
 
-[GitHub]()
+[Thaumic Exploration](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1445786-1-6-4-1-7-10-thaumic-exploration-0-6-0-thaumcraft)
 
-[GitHub]()
+[Thaumic Infusion](http://www.curse.com/mc-mods/minecraft/220308-thaumic-infusion)
 
-[GitHub]()
+[Thaumic Tinkerer](http://www.curse.com/mc-mods/minecraft/thaumic-tinkerer)
 
-[GitHub]()
+[Thermal Dynamics](http://www.curse.com/mc-mods/minecraft/227443-thermal-dynamics)
 
-[GitHub]()
+[Thermal Expansion](http://www.curse.com/mc-mods/minecraft/thermalexpansion)
 
-[GitHub]()
+[Thermal Foundation](http://www.curse.com/mc-mods/minecraft/222880-thermal-foundation)
 
-[GitHub]()
+[Thermal Smeltery](http://www.curse.com/mc-mods/minecraft/227661-thermal-smeltery)
 
-[GitHub]()
+[TiC Tooltips](http://www.curse.com/mc-mods/minecraft/tic-tooltips)
 
-[GitHub]()
+[Tinkers' Mechworks](http://www.curse.com/mc-mods/minecraft/tinkers-mechworks)
 
 [GitHub]()
 
