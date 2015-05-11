@@ -1,0 +1,183 @@
+# zitCraft Mod List
+This is a Mod List for the zitCraft Custom Mod Pack
+(as of May 11th, 2015)
+
+[Admin Commands Toolbox](http://www.curse.com/mc-mods/minecraft/221584-admin-commands-toolbox)
+
+[AE2 Stuff](http://www.curse.com/mc-mods/minecraft/225194-ae2-stuff)
+
+[AgriCraft](http://www.curse.com/mc-mods/minecraft/225635-agricraft)
+
+[Another One Bites the Dust](http://www.curse.com/mc-mods/minecraft/221863-another-one-bites-the-dust#t1:other-downloads)
+
+[AppleCore](http://minecraft.curseforge.com/mc-mods/224472-applecore)
+
+[Applied Energistics 2](http://ae-mod.info/)
+
+[AromaCore](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287828-aroma1997s-mods-betterchests-mining-world-mod)
+
+[Aroma Dimensional World](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287828-aroma1997s-mods-betterchests-mining-world-mod)
+
+[AsieLib](http://wiki.vex.tty.sh/wiki:asielib)
+
+[bdlib](http://minecraft.curseforge.com/mc-mods/70496-bdlib)
+
+[BiblioCraft](http://www.bibliocraftmod.com/)
+
+[Big Reactors](http://www.big-reactors.com/)
+
+[BiomesOPlenty](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286162-biomes-o-plenty-over-75-new-biomes-plants-and-more)
+
+[Blood Magic](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290532-1-7-10-2-1-6-4-blood-magic-v1-3-2-1-updated-apr)
+
+[Botania](http://botaniamod.net/)
+
+[BuildCraft](http://www.mod-buildcraft.com/)
+
+[BuildCraft Compat](http://www.mod-buildcraft.com/)
+
+[Carpenter's Blocks](http://www.carpentersblocks.com/)
+
+[Chisel 2](http://www.curse.com/mc-mods/minecraft/225236-chisel-2)
+
+[Chisel Facades](http://www.curse.com/mc-mods/minecraft/222784-chisel-facades)
+
+[CodeChickenCore](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)
+
+[CoFH Core](hhttp://www.curse.com/mc-mods/minecraft/cofhcore)
+
+[CoFHLib](http://www.curse.com/mc-mods/minecraft/220333-cofhlib)
+
+[Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
+
+[ComputerCraft](http://www.computercraft.info/)
+
+[DecoCraft](http://www.curse.com/mc-mods/minecraft/decocraft)
+
+[Description Tags](http://www.curse.com/mc-mods/minecraft/221990-description-tags)
+
+[Dimensional Anchors](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281065-immibiss-mods-now-with-85-7-less-version-numbers)
+
+[Draconic Evolution](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution)
+
+[Ender IO](http://www.curse.com/mc-mods/minecraft/ender-io)
+
+[Ender Storage](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)
+
+[EnderTech](http://www.curse.com/mc-mods/minecraft/223428-endertech)
+
+[Ender Utilities](http://www.curse.com/mc-mods/minecraft/224320-ender-utilities)
+
+[Ender Zoo](http://www.curse.com/mc-mods/minecraft/225247-ender-zoo)
+
+[Enhanced Portals 3](http://www.curse.com/mc-mods/minecraft/225921-enhanced-portals-3)
+
+[ExtraButtons](http://www.curse.com/mc-mods/minecraft/extrabuttons)
+
+[ExtraTiC](http://www.curse.com/mc-mods/minecraft/extratic)
+
+[Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities)
+
+[FlatSigns](http://www.curse.com/mc-mods/minecraft/flatsigns)
+
+[Fluxed Trinkets](http://www.curse.com/mc-mods/minecraft/224164-fluxed-trinkets)
+
+[FogNerf](http://www.curse.com/mc-mods/minecraft/221849-fognerf)
+
+[Forestry](http://www.curse.com/mc-mods/minecraft/forestry)
+
+[FoxLib](http://www.curse.com/mc-mods/minecraft/223291-foxlib)
+
+[Funky Locomotion](http://www.curse.com/mc-mods/minecraft/224190-funky-locomotion)
+
+[GalacticraftCore](http://micdoodle8.com/)
+
+[GalacticraftPlanets](http://micdoodle8.com/)
+
+[Hardcore Ender Expansion](http://www.curse.com/mc-mods/minecraft/228015-hardcore-ender-expansion)
+
+[Hats](http://www.curse.com/mc-mods/minecraft/229073-hats)
+
+[Hat Stand](http://www.curse.com/mc-mods/minecraft/229076-hat-stand)
+
+[HQM-The Journey](http://minecraft.curseforge.com/mc-mods/77027-hardcore-questing-mode)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+[GitHub](https://github.com/)
+
+
