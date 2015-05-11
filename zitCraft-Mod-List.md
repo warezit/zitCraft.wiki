@@ -1,4 +1,3 @@
-# zitCraft Mod List
 This is a Mod List for the zitCraft Custom Mod Pack
 (as of May 11th, 2015)
 
