@@ -121,7 +121,35 @@ This is a Mod List for the zitCraft Custom Mod Pack
 
 [JourneyMap](http://www.curse.com/mc-mods/minecraft/journeymap-32274)
 
-[GitHub](https://github.com/)
+[Logistics Pipes](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289546-buildcraft-logistics-pipes)
+
+[LunatriusCore](http://www.curse.com/mc-mods/minecraft/225605-lunatriuscore)
+
+[MalisisCore](http://www.curse.com/mc-mods/minecraft/223896-malisiscore)
+
+[Malisis' Doors](http://www.curse.com/mc-mods/minecraft/223891-malisis-doors)
+
+[Mantle](http://www.curse.com/mc-mods/minecraft/mantle)
+
+[Mekanism](http://aidancbrady.com/mekanism/)
+
+[MekanismGenerators](http://aidancbrady.com/mekanism/)
+
+[MekanismTools](http://aidancbrady.com/mekanism/)
+
+[Metallurgy](http://www.curse.com/mc-mods/minecraft/metallurgy)
+
+[Metallurgy Core](http://www.curse.com/mc-mods/minecraft/metallurgy-core)
+
+[MicdoodleCore](http://micdoodle8.com/)
+
+[Minechem](http://www.curse.com/mc-mods/minecraft/minechem)
+
+[Minefactory Reloaded](http://www.curse.com/mc-mods/minecraft/minefactory-reloaded)
+
+[MineTweaker3](http://www.curse.com/mc-mods/minecraft/224029-minetweaker3)
+
+[MineTweaker RecipeMaker](http://www.curse.com/mc-mods/minecraft/226294-minetweaker-recipemaker)
 
 [GitHub](https://github.com/)
 
@@ -150,33 +178,4 @@ This is a Mod List for the zitCraft Custom Mod Pack
 [GitHub](https://github.com/)
 
 [GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
-
 
