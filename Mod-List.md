@@ -102,25 +102,25 @@ This is a Mod List for the zitCraft Custom Mod Pack
 
 [HQM-The Journey](http://minecraft.curseforge.com/mc-mods/77027-hardcore-questing-mode)
 
-[GitHub](https://github.com/)
+[Hunger Overhaul](http://www.curse.com/mc-mods/minecraft/224476-hunger-overhaul)
 
-[GitHub](https://github.com/)
+[iChunUtil](http://www.curse.com/mc-mods/minecraft/229060-ichunutil)
 
-[GitHub](https://github.com/)
+[Iguanas Tinker Tweaks](http://www.curse.com/mc-mods/minecraft/223248-iguanas-tinker-tweaks)
 
-[GitHub](https://github.com/)
+[GitHub](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281065-immibiss-mods-now-with-85-7-less-version-numbers)
 
-[GitHub](https://github.com/)
+[Immibis Core](https://github.com/)
 
-[GitHub](https://github.com/)
+[INpureCore](http://www.curse.com/mc-mods/minecraft/223792-inpurecore)
 
-[GitHub](https://github.com/)
+[InventoryTweaks](http://www.curse.com/mc-mods/minecraft/223094-inventory-tweaks)
 
-[GitHub](https://github.com/)
+[Iron Chests](http://www.curse.com/mc-mods/minecraft/228756-iron-chests)
 
-[GitHub](https://github.com/)
+[Jabba](http://www.curse.com/mc-mods/minecraft/jabba)
 
-[GitHub](https://github.com/)
+[JourneyMap](http://www.curse.com/mc-mods/minecraft/journeymap-32274)
 
 [GitHub](https://github.com/)
 
