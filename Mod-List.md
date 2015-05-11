@@ -44,7 +44,7 @@ This is a Mod List for the zitCraft Custom Mod Pack
 
 [CodeChickenCore](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)
 
-[CoFH Core](hhttp://www.curse.com/mc-mods/minecraft/cofhcore)
+[CoFH Core](http://www.curse.com/mc-mods/minecraft/cofhcore)
 
 [CoFHLib](http://www.curse.com/mc-mods/minecraft/220333-cofhlib)
 
