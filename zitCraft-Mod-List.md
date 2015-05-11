@@ -167,7 +167,7 @@
 
 [ModTweaker](http://www.curse.com/mc-mods/minecraft/220954-modtweaker)
 
-[MorphAdditions](hhttp://www.curse.com/mc-mods/minecraft/223803-morphadditions)
+[MorphAdditions](http://www.curse.com/mc-mods/minecraft/223803-morphadditions)
 
 [Morph](http://www.curse.com/mc-mods/minecraft/229080-morph)
 
