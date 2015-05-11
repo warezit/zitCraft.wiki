@@ -1,4 +1,4 @@
-This is a Mod List for the zitCraft Custom Mod Pack
+1. This is a Mod List for the zitCraft Custom Mod Pack
 (as of May 11th, 2015)
 
 [Admin Commands Toolbox](http://www.curse.com/mc-mods/minecraft/221584-admin-commands-toolbox)
@@ -175,159 +175,157 @@ This is a Mod List for the zitCraft Custom Mod Pack
 
 [OpenBlocks](http://www.curse.com/mc-mods/minecraft/228816-openblocks)
 
-[GitHub](https://github.com/)
+[OpenEye](http://openeye.openmods.info/download)
 
-[GitHub](https://github.com/)
+[OpenModsLib](http://www.curse.com/mc-mods/minecraft/228815-openmodslib)
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
+[GitHub]()
 
-[GitHub](https://github.com/)
-
-[GitHub](https://github.com/)
+[GitHub]()
 
