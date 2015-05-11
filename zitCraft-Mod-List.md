@@ -19,6 +19,8 @@
 
 [AsieLib](http://wiki.vex.tty.sh/wiki:asielib)
 
+[Baubles](http://www.curse.com/mc-mods/minecraft/227083-baubles)
+
 [bdlib](http://minecraft.curseforge.com/mc-mods/70496-bdlib)
 
 [BiblioCraft](http://www.bibliocraftmod.com/)
@@ -31,11 +33,13 @@
 
 [Botania](http://botaniamod.net/)
 
+[bspkrsCore](http://www.curse.com/mc-mods/minecraft/bspkrscore)
+
 [BuildCraft](http://www.mod-buildcraft.com/)
 
 [BuildCraft Compat](http://www.mod-buildcraft.com/)
 
-[Carpenter's Blocks](http://www.carpentersblocks.com/)
+[CodeChickenLib](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956-chickenbones-mods)
 
 [Chisel 2](http://www.curse.com/mc-mods/minecraft/225236-chisel-2)
 
@@ -46,6 +50,10 @@
 [CoFH Core](http://www.curse.com/mc-mods/minecraft/cofhcore)
 
 [CoFHLib](http://www.curse.com/mc-mods/minecraft/220333-cofhlib)
+
+[commons-codec](https://commons.apache.org/proper/commons-codec/download_codec.cgi)
+
+[Commons Compress](https://commons.apache.org/proper/commons-compress/download_compress.cgi)
 
 [Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
 
@@ -85,6 +93,8 @@
 
 [Forestry](http://www.curse.com/mc-mods/minecraft/forestry)
 
+[Forge Multi Part](http://www.curse.com/mc-mods/minecraft/229323-forge-multi-part)
+
 [FoxLib](http://www.curse.com/mc-mods/minecraft/223291-foxlib)
 
 [Funky Locomotion](http://www.curse.com/mc-mods/minecraft/224190-funky-locomotion)
@@ -120,6 +130,8 @@
 [Jabba](http://www.curse.com/mc-mods/minecraft/jabba)
 
 [JourneyMap](http://www.curse.com/mc-mods/minecraft/journeymap-32274)
+
+[LibSandstone](http://www.curse.com/mc-mods/minecraft/224828-libsandstone)
 
 [Logistics Pipes](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289546-buildcraft-logistics-pipes)
 
@@ -158,6 +170,8 @@
 [MorphAdditions](hhttp://www.curse.com/mc-mods/minecraft/223803-morphadditions)
 
 [Morph](http://www.curse.com/mc-mods/minecraft/229080-morph)
+
+[MrTJPCore](http://www.curse.com/mc-mods/minecraft/229002-mrtjpcore)
 
 [Natura](http://www.curse.com/mc-mods/minecraft/natura)
 
@@ -269,7 +283,25 @@
 
 [Tinkers' Mechworks](http://www.curse.com/mc-mods/minecraft/tinkers-mechworks)
 
-[GitHub]()
+[TooMuchLoot](http://www.curse.com/mc-mods/minecraft/220845-toomuchloot)
+
+[TooMuchRain](http://www.curse.com/mc-mods/minecraft/221982-toomuchrain)
+
+[Translocators](http://www.curse.com/mc-mods/minecraft/229318-translocators)
+
+[The Twilight Forest](http://www.curse.com/mc-mods/minecraft/227639-the-twilight-forest)
+
+[Version Checker](http://www.curse.com/mc-mods/minecraft/221140-version-checker)
+
+[Waila](http://www.curse.com/mc-mods/minecraft/waila)
+
+[Waila Harvestability](http://minecraft.curseforge.com/mc-mods/79287-waila-harvestability)
+
+[Wawla - What Are We Looking At](http://www.curse.com/mc-mods/minecraft/224712-wawla-what-are-we-looking-at)
+
+[Witchery](http://www.curse.com/mc-mods/minecraft/witchery)
+
+[WR-CBE - Addons](http://www.curse.com/mc-mods/minecraft/229313-wr-cbe-addons)
 
 [GitHub]()
 
@@ -310,22 +342,3 @@
 [GitHub]()
 
 [GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
-[GitHub]()
-
