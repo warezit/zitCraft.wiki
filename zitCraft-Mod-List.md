@@ -119,9 +119,7 @@
 
 [Iguanas Tinker Tweaks](http://www.curse.com/mc-mods/minecraft/223248-iguanas-tinker-tweaks)
 
-[GitHub](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281065-immibiss-mods-now-with-85-7-less-version-numbers)
-
-[Immibis Core](https://github.com/)
+[Immibis Core](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281065-immibiss-mods-now-with-85-7-less-version-numbers)
 
 [INpureCore](http://www.curse.com/mc-mods/minecraft/223792-inpurecore)
 
